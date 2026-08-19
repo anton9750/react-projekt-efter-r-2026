@@ -1,5 +1,6 @@
 // Fil: /src/components/Button/Button.tsx
-import { ButtonStyled } from "./Button.styled";
+
+import styles from "./Button.module.css";
 
 type ButtonProps = {
   textValue: string;
@@ -9,8 +10,8 @@ type ButtonProps = {
 
 export const Button = ({ textValue, onClick, type = "button" }: ButtonProps) => {
   return (
-    <ButtonStyled type={type} onClick={onClick}>
+    <button className={styles.button} type={type} onClick={onClick}>
       {textValue}
-    </ButtonStyled>
+    </button>
   );
 };
